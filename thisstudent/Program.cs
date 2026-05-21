@@ -32,6 +32,8 @@ namespace thisstudent
             obj.studentDetails();
             Student objc = new Student(102, "Harsha", "ECE");
             objc.studentDetails();
+            Student objs = new Student(103, "Zaina", "MECH");
+            objs.studentDetails();
         }
     }
 }
